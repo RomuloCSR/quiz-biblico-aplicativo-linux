@@ -1,0 +1,11 @@
+# arquivo pronto e capturas ficam fora do git (o tar.gz vai anexado no release)
+release-1.0/
+*.tar.gz
+# build do Linux
+linux/build/
+build/
+__pycache__/
+*.pyc
+# chaves e segredos nunca entram
+*.pem
+.env
