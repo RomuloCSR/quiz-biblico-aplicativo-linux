@@ -3,8 +3,8 @@
 # Uso (PowerShell, na raiz do repositório): wsl -e bash linux/testar-wslg.sh
 set -e
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"  # raiz do repositório
-PACOTE="$RAIZ/release-1.0/QuizBiblico-Linux.tar.gz"
-CAPT="$RAIZ/release-1.0/_capturas"
+PACOTE="$RAIZ/release-1.1/QuizBiblico-Linux.tar.gz"
+CAPT="$RAIZ/release-1.1/_capturas"
 T="$HOME/kc-quiz-linux-repo-teste"
 rm -rf "$T"; mkdir -p "$T" "$CAPT"
 tar -xzf "$PACOTE" -C "$T"

@@ -1,12 +1,12 @@
 #!/bin/bash
-# empacotar.sh - gera release-1.0/QuizBiblico-Linux.tar.gz (pasta QuizBiblico com o
+# empacotar.sh - gera release-1.1/QuizBiblico-Linux.tar.gz (pasta QuizBiblico com o
 # programa quiz-biblico, ui/, ícone, instalar-menu.sh, desinstalar.sh e LEIA-ME.txt).
 # A pasta ui/ é copiada da raiz do repositório a cada vez (não duplique à mão).
 # Uso (WSL ou Linux, na raiz do repositório):  bash linux/empacotar.sh [nome.tar.gz]
 set -e
 cd "$(dirname "$0")"
 NOME="${1:-QuizBiblico-Linux.tar.gz}"
-SAIDA="$(cd .. && pwd)/release-1.0"
+SAIDA="$(cd .. && pwd)/release-1.1"
 mkdir -p "$SAIDA"
 
 # Compila numa pasta do Linux (no disco do Windows as permissões não funcionam)
@@ -48,7 +48,7 @@ PRECISA DE
 Ubuntu 24.04 ou mais novo, ou outro Linux equivalente.
 
 Base: Bíblia Almeida ARC-1911 · Ver. 11/26
-Projeto aberto: https://github.com/RomuloCSR/quiz-biblico-arc1911
+Projeto aberto: https://github.com/RomuloCSR/quiz-biblico-aplicativo-linux
 Gratuito, sem anúncios e sem coleta de dados.
 Doação espontânea para a obra via PIX: 21980934118
 EOF

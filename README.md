@@ -76,9 +76,9 @@ bash linux/empacotar.sh
 ```
 
 O primeiro comando tem que terminar com `RESULTADO: OK, iguais`. O segundo compila e gera
-`release-1.0/QuizBiblico-Linux.tar.gz` (fora do git) e mostra o SHA-256.
+`release-1.1/QuizBiblico-Linux.tar.gz` (fora do git) e mostra o SHA-256.
 
-- Teste no WSLg (Windows): `wsl -e bash linux/testar-wslg.sh` (prints em `release-1.0/_capturas/`).
+- Teste no WSLg (Windows): `wsl -e bash linux/testar-wslg.sh` (prints em `release-1.1/_capturas/`).
 - Ícone: `powershell -ExecutionPolicy Bypass -File ferramentas\gerar-icone-linux.ps1` (no Windows, precisa do Edge; desenho em `ui/icone.svg`).
 - Teste do sorteio: abra `ferramentas/teste-sorteio.html` no navegador.
 
